@@ -1,0 +1,4 @@
+# Painted sets, props and the cast cache: rebuilt by art.py and edit.py
+art/
+# Mixkit recordings: fetched by fetch_sounds.py (their licenses don't allow sharing the raw files)
+sfx/

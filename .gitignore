@@ -1,1 +1,15 @@
 __pycache__/
+# This repository is public on GitHub. What follows stays out of it and travels only with the folder itself.
+# The finished videos (never committed)
+*.mp4
+# Blender files: each set's build script makes them again; .blend1 are Blender's own backups
+*.blend
+*.blend1
+# Recorded sound effects and music (Mixkit, Pixabay): their licenses don't allow sharing the raw files
+projects/*/sfx/
+# Reference pictures downloaded from the web
+projects/*/refs/
+# The laptop move: Claude's memory notes about the user and the move guide, which hold personal details
+/HANDOFF.md
+_handoff/
+handoff/

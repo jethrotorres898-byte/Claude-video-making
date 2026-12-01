@@ -1,0 +1,793 @@
+{
+"duration": 47.47,
+"lines": [
+{
+"line": 0,
+"s": 0.0,
+"e": 5.4,
+"text": "Falling in love can actually make it harder to focus. And scientists tested it."
+},
+{
+"line": 1,
+"s": 5.68,
+"e": 11.2,
+"text": "You see, researchers at Leiden University studied forty-three students who had just started dating."
+},
+{
+"line": 2,
+"s": 11.56,
+"e": 16.2,
+"text": "First, they played them romantic music and had them remember a romantic moment."
+},
+{
+"line": 3,
+"s": 16.56,
+"e": 22.32,
+"text": "Then they gave them focus tests, like this one: say the color of the word, not the word."
+},
+{
+"line": 4,
+"s": 23.5,
+"e": 24.38,
+"text": "Sounds easy, right?"
+},
+{
+"line": 5,
+"s": 25.22,
+"e": 29.24,
+"text": "But the more in love they were, the worse they were at ignoring distractions."
+},
+{
+"line": 6,
+"s": 29.24,
+"e": 35.36,
+"text": "The researcher says it's probably because your brain spends so much energy thinking about that person."
+},
+{
+"line": 7,
+"s": 35.66,
+"e": 41.58,
+"text": "So if you just started dating someone and suddenly can't focus in class... it's not just you."
+},
+{
+"line": 8,
+"s": 42.76,
+"e": 47.3,
+"text": "Know someone who hasn't focused since they started dating? Send this to them."
+}
+],
+"words": [
+{
+"w": "Falling",
+"s": 0.0,
+"e": 0.48,
+"line": 0
+},
+{
+"w": "in",
+"s": 0.48,
+"e": 0.62,
+"line": 0
+},
+{
+"w": "love",
+"s": 0.62,
+"e": 0.94,
+"line": 0
+},
+{
+"w": "can",
+"s": 0.94,
+"e": 1.26,
+"line": 0
+},
+{
+"w": "actually",
+"s": 1.26,
+"e": 1.8,
+"line": 0
+},
+{
+"w": "make",
+"s": 1.8,
+"e": 2.12,
+"line": 0
+},
+{
+"w": "it",
+"s": 2.12,
+"e": 2.22,
+"line": 0
+},
+{
+"w": "harder",
+"s": 2.22,
+"e": 2.72,
+"line": 0
+},
+{
+"w": "to",
+"s": 2.72,
+"e": 2.96,
+"line": 0
+},
+{
+"w": "focus.",
+"s": 2.96,
+"e": 3.36,
+"line": 0
+},
+{
+"w": "And",
+"s": 3.8,
+"e": 4.08,
+"line": 0
+},
+{
+"w": "scientists",
+"s": 4.08,
+"e": 4.6,
+"line": 0
+},
+{
+"w": "tested",
+"s": 4.6,
+"e": 5.2,
+"line": 0
+},
+{
+"w": "it.",
+"s": 5.2,
+"e": 5.4,
+"line": 0
+},
+{
+"w": "You",
+"s": 5.68,
+"e": 5.78,
+"line": 1
+},
+{
+"w": "see,",
+"s": 5.78,
+"e": 5.96,
+"line": 1
+},
+{
+"w": "researchers",
+"s": 6.8,
+"e": 6.8,
+"line": 1
+},
+{
+"w": "at",
+"s": 6.8,
+"e": 7.1,
+"line": 1
+},
+{
+"w": "Leiden",
+"s": 7.1,
+"e": 7.44,
+"line": 1
+},
+{
+"w": "University",
+"s": 7.44,
+"e": 8.0,
+"line": 1
+},
+{
+"w": "studied",
+"s": 8.0,
+"e": 8.6,
+"line": 1
+},
+{
+"w": "forty-three",
+"s": 8.6,
+"e": 9.28,
+"line": 1
+},
+{
+"w": "students",
+"s": 9.28,
+"e": 9.84,
+"line": 1
+},
+{
+"w": "who",
+"s": 9.84,
+"e": 10.1,
+"line": 1
+},
+{
+"w": "had",
+"s": 10.1,
+"e": 10.2,
+"line": 1
+},
+{
+"w": "just",
+"s": 10.2,
+"e": 10.48,
+"line": 1
+},
+{
+"w": "started",
+"s": 10.48,
+"e": 10.88,
+"line": 1
+},
+{
+"w": "dating.",
+"s": 10.88,
+"e": 11.2,
+"line": 1
+},
+{
+"w": "First,",
+"s": 11.56,
+"e": 11.82,
+"line": 2
+},
+{
+"w": "they",
+"s": 12.22,
+"e": 12.34,
+"line": 2
+},
+{
+"w": "played",
+"s": 12.34,
+"e": 12.62,
+"line": 2
+},
+{
+"w": "them",
+"s": 12.62,
+"e": 12.84,
+"line": 2
+},
+{
+"w": "romantic",
+"s": 12.84,
+"e": 13.34,
+"line": 2
+},
+{
+"w": "music",
+"s": 13.34,
+"e": 13.84,
+"line": 2
+},
+{
+"w": "and",
+"s": 13.84,
+"e": 14.28,
+"line": 2
+},
+{
+"w": "had",
+"s": 14.28,
+"e": 14.5,
+"line": 2
+},
+{
+"w": "them",
+"s": 14.5,
+"e": 14.68,
+"line": 2
+},
+{
+"w": "remember",
+"s": 14.68,
+"e": 15.04,
+"line": 2
+},
+{
+"w": "a",
+"s": 15.04,
+"e": 15.28,
+"line": 2
+},
+{
+"w": "romantic",
+"s": 15.28,
+"e": 15.74,
+"line": 2
+},
+{
+"w": "moment.",
+"s": 15.74,
+"e": 16.2,
+"line": 2
+},
+{
+"w": "Then",
+"s": 16.56,
+"e": 16.96,
+"line": 3
+},
+{
+"w": "they",
+"s": 16.96,
+"e": 17.24,
+"line": 3
+},
+{
+"w": "gave",
+"s": 17.24,
+"e": 17.42,
+"line": 3
+},
+{
+"w": "them",
+"s": 17.42,
+"e": 17.56,
+"line": 3
+},
+{
+"w": "focus",
+"s": 17.56,
+"e": 17.92,
+"line": 3
+},
+{
+"w": "tests,",
+"s": 17.92,
+"e": 18.34,
+"line": 3
+},
+{
+"w": "like",
+"s": 18.74,
+"e": 18.9,
+"line": 3
+},
+{
+"w": "this",
+"s": 18.9,
+"e": 19.12,
+"line": 3
+},
+{
+"w": "one:",
+"s": 19.12,
+"e": 19.32,
+"line": 3
+},
+{
+"w": "say",
+"s": 19.68,
+"e": 19.84,
+"line": 3
+},
+{
+"w": "the",
+"s": 19.84,
+"e": 20.04,
+"line": 3
+},
+{
+"w": "color",
+"s": 20.04,
+"e": 20.46,
+"line": 3
+},
+{
+"w": "of",
+"s": 20.46,
+"e": 20.7,
+"line": 3
+},
+{
+"w": "the",
+"s": 20.7,
+"e": 20.82,
+"line": 3
+},
+{
+"w": "word,",
+"s": 20.82,
+"e": 21.1,
+"line": 3
+},
+{
+"w": "not",
+"s": 21.46,
+"e": 21.74,
+"line": 3
+},
+{
+"w": "the",
+"s": 21.74,
+"e": 21.98,
+"line": 3
+},
+{
+"w": "word.",
+"s": 21.98,
+"e": 22.32,
+"line": 3
+},
+{
+"w": "Sounds",
+"s": 23.5,
+"e": 23.74,
+"line": 4
+},
+{
+"w": "easy,",
+"s": 23.74,
+"e": 24.1,
+"line": 4
+},
+{
+"w": "right?",
+"s": 24.1,
+"e": 24.38,
+"line": 4
+},
+{
+"w": "But",
+"s": 25.22,
+"e": 25.34,
+"line": 5
+},
+{
+"w": "the",
+"s": 25.34,
+"e": 25.48,
+"line": 5
+},
+{
+"w": "more",
+"s": 25.48,
+"e": 25.82,
+"line": 5
+},
+{
+"w": "in",
+"s": 25.82,
+"e": 25.98,
+"line": 5
+},
+{
+"w": "love",
+"s": 25.98,
+"e": 26.22,
+"line": 5
+},
+{
+"w": "they",
+"s": 26.22,
+"e": 26.46,
+"line": 5
+},
+{
+"w": "were,",
+"s": 26.46,
+"e": 26.72,
+"line": 5
+},
+{
+"w": "the",
+"s": 27.08,
+"e": 27.24,
+"line": 5
+},
+{
+"w": "worse",
+"s": 27.24,
+"e": 27.62,
+"line": 5
+},
+{
+"w": "they",
+"s": 27.62,
+"e": 27.9,
+"line": 5
+},
+{
+"w": "were",
+"s": 27.9,
+"e": 28.12,
+"line": 5
+},
+{
+"w": "at",
+"s": 28.12,
+"e": 28.26,
+"line": 5
+},
+{
+"w": "ignoring",
+"s": 28.26,
+"e": 28.6,
+"line": 5
+},
+{
+"w": "distractions.",
+"s": 28.6,
+"e": 29.24,
+"line": 5
+},
+{
+"w": "The",
+"s": 29.24,
+"e": 29.92,
+"line": 6
+},
+{
+"w": "researcher",
+"s": 29.92,
+"e": 30.3,
+"line": 6
+},
+{
+"w": "says",
+"s": 30.3,
+"e": 30.72,
+"line": 6
+},
+{
+"w": "it's",
+"s": 30.72,
+"e": 31.14,
+"line": 6
+},
+{
+"w": "probably",
+"s": 31.14,
+"e": 31.54,
+"line": 6
+},
+{
+"w": "because",
+"s": 31.54,
+"e": 31.96,
+"line": 6
+},
+{
+"w": "your",
+"s": 31.96,
+"e": 32.16,
+"line": 6
+},
+{
+"w": "brain",
+"s": 32.16,
+"e": 32.5,
+"line": 6
+},
+{
+"w": "spends",
+"s": 32.5,
+"e": 32.78,
+"line": 6
+},
+{
+"w": "so",
+"s": 32.78,
+"e": 33.26,
+"line": 6
+},
+{
+"w": "much",
+"s": 33.26,
+"e": 33.52,
+"line": 6
+},
+{
+"w": "energy",
+"s": 33.52,
+"e": 33.92,
+"line": 6
+},
+{
+"w": "thinking",
+"s": 33.92,
+"e": 34.38,
+"line": 6
+},
+{
+"w": "about",
+"s": 34.38,
+"e": 34.72,
+"line": 6
+},
+{
+"w": "that",
+"s": 34.72,
+"e": 34.92,
+"line": 6
+},
+{
+"w": "person.",
+"s": 34.92,
+"e": 35.36,
+"line": 6
+},
+{
+"w": "So",
+"s": 35.66,
+"e": 35.92,
+"line": 7
+},
+{
+"w": "if",
+"s": 35.92,
+"e": 36.32,
+"line": 7
+},
+{
+"w": "you",
+"s": 36.32,
+"e": 36.46,
+"line": 7
+},
+{
+"w": "just",
+"s": 36.46,
+"e": 36.78,
+"line": 7
+},
+{
+"w": "started",
+"s": 36.78,
+"e": 37.18,
+"line": 7
+},
+{
+"w": "dating",
+"s": 37.18,
+"e": 37.44,
+"line": 7
+},
+{
+"w": "someone",
+"s": 37.44,
+"e": 37.94,
+"line": 7
+},
+{
+"w": "and",
+"s": 37.94,
+"e": 38.26,
+"line": 7
+},
+{
+"w": "suddenly",
+"s": 38.26,
+"e": 38.7,
+"line": 7
+},
+{
+"w": "can't",
+"s": 38.7,
+"e": 39.18,
+"line": 7
+},
+{
+"w": "focus",
+"s": 39.18,
+"e": 39.48,
+"line": 7
+},
+{
+"w": "in",
+"s": 39.48,
+"e": 39.7,
+"line": 7
+},
+{
+"w": "class...",
+"s": 39.7,
+"e": 40.02,
+"line": 7
+},
+{
+"w": "it's",
+"s": 40.54,
+"e": 40.8,
+"line": 7
+},
+{
+"w": "not",
+"s": 40.8,
+"e": 41.0,
+"line": 7
+},
+{
+"w": "just",
+"s": 41.0,
+"e": 41.26,
+"line": 7
+},
+{
+"w": "you.",
+"s": 41.26,
+"e": 41.58,
+"line": 7
+},
+{
+"w": "Know",
+"s": 42.76,
+"e": 43.0,
+"line": 8
+},
+{
+"w": "someone",
+"s": 43.0,
+"e": 43.32,
+"line": 8
+},
+{
+"w": "who",
+"s": 43.32,
+"e": 43.58,
+"line": 8
+},
+{
+"w": "hasn't",
+"s": 43.58,
+"e": 44.08,
+"line": 8
+},
+{
+"w": "focused",
+"s": 44.08,
+"e": 44.48,
+"line": 8
+},
+{
+"w": "since",
+"s": 44.48,
+"e": 44.88,
+"line": 8
+},
+{
+"w": "they",
+"s": 44.88,
+"e": 45.1,
+"line": 8
+},
+{
+"w": "started",
+"s": 45.1,
+"e": 45.42,
+"line": 8
+},
+{
+"w": "dating?",
+"s": 45.42,
+"e": 45.82,
+"line": 8
+},
+{
+"w": "Send",
+"s": 46.24,
+"e": 46.58,
+"line": 8
+},
+{
+"w": "this",
+"s": 46.58,
+"e": 46.88,
+"line": 8
+},
+{
+"w": "to",
+"s": 46.88,
+"e": 47.1,
+"line": 8
+},
+{
+"w": "them.",
+"s": 47.1,
+"e": 47.3,
+"line": 8
+}
+]
+}
